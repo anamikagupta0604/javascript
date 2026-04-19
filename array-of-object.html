@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <body>
+            <h1>Array of object</h1>
+            <ul id="user-list"></ul>
+
+        </body>
+        <script>
+            let users=[
+                {name:'anil',age:29,email:'anil@tst.com'},
+                {name:'sam',age:30,email:'sam@tst.com'},
+                {name:'ram',age:31,email:'ram@tst.com'}
+            ]
+            let list = document.getElementById('user-list');
+            List.innerHTML="";
+            //looping
+            // for(let user of users){
+            //     list.innerHTML+="<li>Hello,User name is <b> "+user.name+"</b> and user age is"+user.age+"</li>"
+            //     console.log(user.age);
+            // }
+                users.forEach((user) => {
+    list.innerHTML += "<li>Hello, User name is <b>" 
+        + user.name + "</b> and user age is " 
+        + user.age + "</li>";
+});
+
+
+        </script>
+    </head>
+</html>

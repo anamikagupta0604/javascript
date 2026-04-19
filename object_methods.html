@@ -1,0 +1,25 @@
+<html>
+    <head>
+        </head>
+        <body>
+            <h1>Object Methods</h1>
+            <script>
+                let userDetails={
+                    name:"anil gupta",
+                    age:29,
+                    city:"hyderabad",
+                    greet:function(){
+                        return"Hello"+ this.name+",how are you";
+                },
+                hello:function(from){
+                    // return "hello"+this.name+",how are you? this is"+from;
+                    return this.greet()+"this is"+from;
+                }
+            }
+                
+                console.log(userDetails.hello(peter));
+            </script>
+            
+        </body>
+    </head>
+</html>

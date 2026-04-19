@@ -1,0 +1,44 @@
+<html>
+<head>
+</head>
+
+<body>
+    <h1>List of Array Element</h1>
+
+    <span>Element Position</span>
+    <input type="text" id="position" placeholder="enter position">
+    <br><br>
+
+    <span>Element Value</span>
+    <input type="text" id="value" placeholder="enter value">
+    <br><br>
+
+    <button onclick="addElement()">Display Items</button>
+
+    <ul id="List"></ul>
+
+    <script>
+        let users = ["anamika", "sanjana", "priya"];
+
+        function addElement() {
+            let val = document.getElementById('value').value;
+            let pos = document.getElementById('position').value;
+
+            // convert position to number
+            pos = parseInt(pos);
+
+            // insert element at given position
+            if (!isNaN(pos)) {
+                users.splice(pos, 0, val);
+            }
+
+            let list = document.getElementById('List');
+            list.innerHTML = "";
+
+            for (let user of users) {
+                list.innerHTML += "<li>" + user + "</li>";
+            }
+        }
+    </script>
+</body>
+</html>

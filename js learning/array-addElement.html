@@ -1,0 +1,30 @@
+<html>
+    <head>
+        <body>
+            <h1>Array Add Element</h1>
+            <span>Element Position</span>
+            <input type="text" id="postion" placeholder="enter position">
+            <br><br>
+            <span>Element Name</span>
+             <input type="text" id="value" placeholder="enter value">
+             <br>
+             <br>
+             <button onclick="addElement()">Add Element</button>
+            <script>
+                let users=["anamika","sanjana","priya"]
+                // users.push("sneha");
+                // users.unshift("sneha");
+                // users.splice(1,0,"user1","user2")
+                // console.log(users);
+
+                function addElement(){
+                    let val = document.getElementById('value').value;
+                    let pos= document.getElementById('position').value;
+                    users.spile(pos,0,val)
+                    console.log(users);
+                }
+
+            </script>
+        </body>
+    </head>
+</html>
