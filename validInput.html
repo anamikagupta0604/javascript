@@ -1,0 +1,31 @@
+<html>
+<head>
+</head>
+<body>
+
+<input type="text" onblur="validateInputField(event)">
+
+<span style="color:red" id="user-message"></span>
+
+<script>
+function validateInputField(event){
+    let val = event.target.value;
+    let validateEl = document.getElementById('user-message');
+
+    validateEl.style.display = "block";
+
+    if(val.length < 4){
+        validateEl.textContent = "Min length is 4";
+    } 
+    else if(val.length > 12){
+        validateEl.textContent = "Max length is 12";
+    } 
+    else{
+        validateEl.textContent = "";
+        validateEl.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>
