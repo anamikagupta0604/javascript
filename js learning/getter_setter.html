@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getter and Setter</title>
+</head>
+<body>
+    <h1>Getter and Setter</h1>
+    <Script>
+        let obj={
+            firstName:"anil",
+            lastName:"sidhu",
+            set setName(fullName){
+                const breakName=fullName.split(" ");
+                this.firstName=breakName[0];
+                this.lastName=breakName[1];
+
+            },
+            get getName(){
+                return "Hello my name is"+ this.firstName+" "+this.lastName;
+            }
+
+
+        }
+        
+        obj.setName="peter parker";
+        console.log(obj.getName);
+        
+    </Script>
+    
+</body>
+</html>

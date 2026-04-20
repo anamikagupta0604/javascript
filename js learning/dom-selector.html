@@ -1,0 +1,24 @@
+//both query selector and query selectorall are js dom methods used to slect html elements
+//using css-style selctors.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Query Selector</title>
+</head>
+<body>
+    <h1>heading text 1</h1>
+    <h1>heading text 2</h1>
+     <h1>heading text 3</h1>
+    <script>
+        let heading=document.querySelectorAll("h1").innerText;
+        console.log(heading[2].innerText);
+        // let span=document.querySelector("span").innerText;
+        // console.log(span);
+
+   
+    </script>
+    
+</body>
+</html>

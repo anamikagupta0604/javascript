@@ -1,0 +1,23 @@
+//dom (document object model)
+//the document object model is a object based respresentation of an html,
+//created by the browser,whcih allows javascript to control and manipulate html elements
+//in the dom,each element is converted into a node
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document object model</title>
+</head>
+<body>
+    <h1>Document object model</h1>
+    <script>
+        // document.querySelector("h1").innerText="hello"
+        let heading = document.querySelector("h1").innerText;
+        console.log(heading);
+        let span=document.querySelector("span").innerText;
+        console.log(span);
+    </script>
+    
+</body>
+</html>
