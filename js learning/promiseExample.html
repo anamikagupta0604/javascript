@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example of Promise</title>
+</head>
+<body>
+    <h1>Example of Promise</h1>
+
+    <script>
+        async function apiHandling() {
+            const url = "https://dummyjson.com/products";
+
+            let apiResult = await fetch(url);   // fetch response
+            let data = await apiResult.json();  // convert to JSON
+
+            console.log(data);
+        }
+
+        apiHandling();
+    </script>
+</body>
+</html>
