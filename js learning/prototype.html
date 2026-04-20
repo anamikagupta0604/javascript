@@ -1,0 +1,30 @@
+//prototype is an object thta other objects can inherit properties and methods from
+we use prototype mainly for efficiency and memory saving
+//instead of creating the same function again and again object , we put it in the prototype so all objects can share it 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prototype in js</title>
+</head>
+<body>
+    <script>
+        function User(){
+            this.name="anil sidhu";
+             this.sayHi=function(){
+                console.log(this.name);
+            }
+        }
+        user.prototype.sayHi=fucntion(){
+            console.log(this.name);
+        }
+         u1= new User();
+         u2 = new User();
+
+        u1.sayHi();
+        u2.sayHi();
+    </script>
+    
+</body>
+</html>

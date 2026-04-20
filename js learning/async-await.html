@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Async Await</title>
+</head>
+<body>
+    <h1>Async Await</h1>
+    <script>
+        const loginPromise=new Promise((resolve,reject)=>{
+            setTimeout(()=>{
+                resolve("Login Successfull")
+            },2000)
+        })
+        // loginPromise.then((Result)=>{
+        //     console.log(result);
+        // })
+
+        // const result=await loginPromise;
+        // console.log(result);
+        async function handleLoginPromise(){
+            const result = await loginPromise;
+            console.log(result);
+        }
+        handleLoginPromise();
+
+    </script>
+    
+</body>
+</html>

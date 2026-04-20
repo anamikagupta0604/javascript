@@ -1,0 +1,25 @@
+//constructor function is a special function used to
+create multiple objects with the same structure,why constructor function is used because it allows us to create multiple objects with the same properties and methods without having to repeat the code for each object.
+//constructor func uses to creating multiple simlar objects,memory optimization with prototype
+constructor functions are the base pf classes
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>constructor</title>
+</head>
+<body>
+    <h1>Constructor func in js</h1>
+    <script>
+      function User(){
+        this.name="Anil"
+      } 
+      let student = new User();
+      let teacher=new User();
+
+      console.log(student);
+    </script>
+    
+</body>
+</html>
