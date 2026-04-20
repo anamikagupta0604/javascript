@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>callback function</title>
+</head>
+<body>
+    <h1>Callback Function</h1>
+    <script>
+        function greet(name,callback){
+            console.log("hello",name)
+            callback(name)
+        }
+        // function bye(username){
+        //     console.log("good bye")
+        // }
+        greet("Anil",function(username){
+            console.log("good bye",username)
+        })
+
+    </script>
+    
+</body>
+</html>
